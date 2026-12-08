@@ -178,9 +178,26 @@ def check_copy(rep, docs, copy, brand):
     def body(doc):
         return "\n".join(t.content for t in doc.texts())
 
-    intro = body(by_id["intro"][0])
-    rep.add("copy.intro_scale", "member scale reads as a variable placeholder",
-            "约 N 家会员企业" in intro, [t.token for t in by_id["intro"][0].texts() if t.token])
+    import model
+
+    intro_doc = by_id["intro"][0]
+    tokens = [t for t in intro_doc.texts() if t.token == spec.MEMBER_COUNT_TOKEN]
+    template = copy["intro"]["scale"]["line"]
+    rep.add("copy.member_template", "the copy keeps the {{member_count}} merge field",
+            spec.MEMBER_COUNT_TOKEN in template, template)
+    rep.add("copy.member_default", "a default build leaves the merge field visible",
+            len(tokens) == 1 and spec.MEMBER_COUNT_TOKEN in tokens[0].content,
+            tokens[0].content if tokens else "no token text")
+    demo_doc = model.build(brand, intro_doc.size, copy, "intro", member_count=120)
+    demo_line = [t.content for t in demo_doc.texts() if t.token == spec.MEMBER_COUNT_TOKEN]
+    rep.add("copy.member_injection", "build with member_count=120 renders the number",
+            demo_line == ["约 120 家会员企业"], demo_line)
+    rep.add("copy.member_order", "member_count is declared with its placeholder",
+            copy["meta"]["variables"]["member_count"]["placeholder"] == spec.MEMBER_COUNT_TOKEN,
+            copy["meta"]["variables"]["member_count"])
+    demo_png = os.path.join(ROOT, "out", "preview", "member-scale-demo__800x2000.png")
+    rep.add("copy.member_demo", "merge-field demo preview exists",
+            os.path.isfile(demo_png), os.path.relpath(demo_png, ROOT))
     rep.add("copy.intro_services", "four core services on the intro banner",
             len(copy["intro"]["services"]) == 4,
             [s["name"] for s in copy["intro"]["services"]])

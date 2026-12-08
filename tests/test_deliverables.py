@@ -82,13 +82,28 @@ class Deliverables(unittest.TestCase):
                     self.assertFalse(dx > 1.0 and dy > 1.0,
                                      "%r overlaps %r" % (a.content[:10], b.content[:10]))
 
-    def test_member_count_is_a_variable(self):
+    def test_member_count_is_a_build_time_variable(self):
+        # 1. the copy holds a merge field, not a number
+        template = self.copy["intro"]["scale"]["line"]
+        self.assertEqual(template, "约 {{member_count}} 家会员企业")
+        self.assertEqual(self.copy["meta"]["variables"]["member_count"]["placeholder"],
+                         "{{member_count}}")
+        # 2. a default build keeps the field visible (template hand-off)
         intro = self.doc("intro", "800x2000")
-        tokens = {t.token for t in intro.texts() if t.token}
-        self.assertIn("{{member_count}}", tokens)
-        scale = [t for t in intro.texts() if t.token == "{{member_count}}"][0]
-        self.assertIn("N", scale.content)
-        self.assertIn("member_count", self.copy["meta"]["variables"])
+        default_line = [t.content for t in intro.texts()
+                        if t.token == "{{member_count}}"]
+        self.assertEqual(default_line, ["约 {{member_count}} 家会员企业"])
+        # 3. supplying a value substitutes it, and the line still fits the strip
+        for size in self.sizes:
+            doc = model.build(self.brand, size, self.copy, "intro", member_count=120)
+            line = [t for t in doc.texts() if t.token == "{{member_count}}"][0]
+            self.assertEqual(line.content, "约 120 家会员企业")
+            self.assertLessEqual(line.width, size.content_width - 64 + 0.01)
+            self.assertGreaterEqual(T.ink_height_mm(line.size, line.weight), 30.0)
+        # 4. the literal "N" placeholder is still renderable for legacy layouts
+        legacy = model.build(self.brand, self.sizes[0], self.copy, "intro", member_count="N")
+        self.assertIn("约 N 家会员企业",
+                      [t.content for t in legacy.texts()])
 
     def test_no_phone_numbers_and_consult_is_a_qr(self):
         for doc in self.docs:

@@ -1,5 +1,5 @@
 ClawHunt 2729 roll-up banners -- preflight report
-checks: 261 passed, 0 failed
+checks: 265 passed, 0 failed
 
 [PASS] sizes.count                        two roll-up sizes are defined
 [PASS] sizes.trim                         trim sizes 800x2000 and 850x2000 mm
@@ -149,7 +149,11 @@ checks: 261 passed, 0 failed
 [PASS] image_dpi.activity-closed 850x2000.hero-field-850x2000-print.jpg placed image >= 150 dpi (activity-closed 850x2000, art)
 [PASS] image_dpi.activity-closed 850x2000.hero-field-850x2000-screen.jpg placed image >= 150 dpi (activity-closed 850x2000, art-preview)
 [PASS] ink_limit.activity-closed 850x2000 total ink <= 300 percent (activity-closed 850x2000)
-[PASS] copy.intro_scale                   member scale reads as a variable placeholder
+[PASS] copy.member_template               the copy keeps the {{member_count}} merge field
+[PASS] copy.member_default                a default build leaves the merge field visible
+[PASS] copy.member_injection              build with member_count=120 renders the number
+[PASS] copy.member_order                  member_count is declared with its placeholder
+[PASS] copy.member_demo                   merge-field demo preview exists
 [PASS] copy.intro_services                four core services on the intro banner
 [PASS] copy.intro_position                one-sentence positioning line present
 [PASS] copy.recruit_benefits              five member benefits

@@ -2,7 +2,7 @@
   "upstream": "NotoSansSC-VF.ttf",
   "license": "SIL Open Font License 1.1",
   "license_file": "OFL.txt",
-  "text_sha256": "237284e125467088",
+  "text_sha256": "146228ead900c3c3",
   "faces": [
     {
       "file": "NotoSansSC-Regular.ttf",
@@ -20,5 +20,5 @@
       "family": "Noto Sans SC"
     }
   ],
-  "subset_glyph_budget": 460
+  "subset_glyph_budget": 462
 }

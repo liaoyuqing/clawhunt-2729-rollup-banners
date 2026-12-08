@@ -164,7 +164,7 @@
       "id": "margins.intro 800x2000",
       "title": "text stays inside the side margins (intro 800x2000)",
       "ok": true,
-      "detail": "left 56.0 / right 680.0 vs margin 56.0"
+      "detail": "left 56.0 / right 718.2 vs margin 56.0"
     },
     {
       "id": "overlap.intro 800x2000",
@@ -554,7 +554,7 @@
       "id": "margins.intro 850x2000",
       "title": "text stays inside the side margins (intro 850x2000)",
       "ok": true,
-      "detail": "left 59.5 / right 695.0 vs margin 59.5"
+      "detail": "left 59.5 / right 721.7 vs margin 59.5"
     },
     {
       "id": "overlap.intro 850x2000",
@@ -899,13 +899,42 @@
       "detail": "max navy-deep at 273 percent"
     },
     {
-      "id": "copy.intro_scale",
-      "title": "member scale reads as a variable placeholder",
+      "id": "copy.member_template",
+      "title": "the copy keeps the {{member_count}} merge field",
+      "ok": true,
+      "detail": "约 {{member_count}} 家会员企业"
+    },
+    {
+      "id": "copy.member_default",
+      "title": "a default build leaves the merge field visible",
+      "ok": true,
+      "detail": "约 {{member_count}} 家会员企业"
+    },
+    {
+      "id": "copy.member_injection",
+      "title": "build with member_count=120 renders the number",
       "ok": true,
       "detail": [
-        "brand_placeholder",
-        "{{member_count}}"
+        "约 120 家会员企业"
       ]
+    },
+    {
+      "id": "copy.member_order",
+      "title": "member_count is declared with its placeholder",
+      "ok": true,
+      "detail": {
+        "token": "会员规模",
+        "placeholder": "{{member_count}}",
+        "default": "{{member_count}}",
+        "sample": "120",
+        "rule": "构建期注入：--member-count 120 渲染「约 120 家会员企业」；不传参数时保留 {{member_count}} 合并字段，供排版/DAM 侧替换。"
+      }
+    },
+    {
+      "id": "copy.member_demo",
+      "title": "merge-field demo preview exists",
+      "ok": true,
+      "detail": "out\\preview\\member-scale-demo__800x2000.png"
     },
     {
       "id": "copy.intro_services",
@@ -1616,7 +1645,7 @@
       "detail": "200.0 dpi, 6740 px over 856.0 mm"
     }
   ],
-  "pass": 261,
+  "pass": 265,
   "fail": 0,
   "ok": true
 }

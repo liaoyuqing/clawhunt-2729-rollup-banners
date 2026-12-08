@@ -2,14 +2,24 @@
 
 所有可替换内容集中在 `content/copy.json`，改完重跑 `python tools/build.py` 即可，版式会自动重排并重新断言。
 
-## 会员规模
+## 会员规模（合并字段，构建期注入）
+
+会员数量不是写死的数字，而是一个合并字段：
 
 ```json
-"scale": { "line": "约 N 家会员企业", "label": "会员规模", "token": "{{member_count}}" }
+"scale": { "line": "约 {{member_count}} 家会员企业", "label": "会员规模", "token": "{{member_count}}" }
 ```
 
-把 `N` 换成真实数字（例如「约 120 家会员企业」）即可；字数增加时字号不会自动缩小，
-若超出沙色面板宽度，构建会因文字越界而失败，此时可把 `content/brand.json` 里的 `stat` 字号调小一档。
+- 直接 `python tools/build.py`：画面里保留 `{{member_count}}` 本身，表示"这里等一个数字"，适合作为模板交接；
+- `python tools/build.py --member-count 120`：渲染成「约 120 家会员企业」；
+- `--member-count N`：渲染成字面 `N`（旧版排版习惯）；
+- 任何一次构建都会额外写出 `out/preview/member-scale-demo__800x2000.png`（用 120 渲染），
+  用来核对注入是否生效。
+
+字号不是固定值：`tools/model.py` 会在 76/66/56/48/44/40/38 mm 里挑一个最合适、
+且能让整行落在沙色面板内的字号，所以占位符和真实数字都能排进版心；下限仍是 38 mm em（≥30 mm 字高）。
+
+其它文案（活动名称、时间、议程、嘉宾）直接改 `content/copy.json` 再重跑构建即可。
 
 ## 活动信息
 

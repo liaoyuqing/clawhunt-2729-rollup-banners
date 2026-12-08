@@ -19,12 +19,25 @@ from __future__ import annotations
 import math
 
 import icons
+import spec
 import text as T
 from scene import Arc, Circle, Document, ImageEl, Line, Polyline, QrEl, Rect
 
 ART_FADE = 150.0        # mm of tonal fade under the hero band
 
 BUILDERS = {}
+
+# Candidate sizes for the member-scale line: the merge field ({{member_count}}) is
+# much wider than a filled number, so the line is fitted instead of hard-coded.
+SCALE_STEPS = (76.0, 66.0, 56.0, 48.0, 44.0, 40.0, 38.0)
+
+
+def _fit_size(content: str, steps, max_width: float, weight: str = "bold") -> float:
+    """Largest candidate size at which *content* fits inside *max_width* mm."""
+    for step in steps:
+        if T.width_mm(content, weight, step) <= max_width:
+            return step
+    return steps[-1]
 
 
 def _b(size) -> float:
@@ -176,7 +189,7 @@ def _hero_head(ctx: Ctx, kicker, h1, lead_lines, h1_size, motif):
 
 
 # --------------------------------------------------------------------------- 1. intro
-def build_intro(ctx: Ctx, copy: dict):
+def build_intro(ctx: Ctx, copy: dict, member_count=None):
     c, s, brand = ctx.c, ctx.size, ctx.brand
     m, cw = ctx.m, ctx.cw
     d = copy["intro"]
@@ -205,7 +218,11 @@ def build_intro(ctx: Ctx, copy: dict):
     ctx.rect(m, strip_y, 10, strip_h, fill=c("orange"), role="panel")
     ctx.text(m + 40, strip_y + strip_h - 44, d["scale"]["label"], brand.size("micro"),
              "medium", c("navy"), role="label")
-    ctx.text(m + 40, strip_y + 48, d["scale"]["line"], brand.size("stat"), "bold",
+    # merge field: the copy keeps {{member_count}}, the build substitutes it only
+    # when a value is supplied (tools/build.py --member-count 120).
+    scale_line = spec.render_member_count(d["scale"]["line"], member_count)
+    scale_size = _fit_size(scale_line, SCALE_STEPS, cw - 64)
+    ctx.text(m + 40, strip_y + 48, scale_line, scale_size, "bold",
              c("navy"), role="variable", token=d["scale"]["token"])
 
     ch_y = strip_y - 56
@@ -342,7 +359,8 @@ def build_activity(ctx: Ctx, copy: dict, tag: str):
 BUILDERS = {"intro": build_intro, "recruit": build_recruit, "activity": build_activity}
 
 
-def build(brand, size, copy, variant: str, tag: str | None = None) -> Document:
+def build(brand, size, copy, variant: str, tag: str | None = None,
+          member_count=None) -> Document:
     if variant == "intro":
         title, doc_id = "平台介绍", "intro"
     elif variant == "recruit":
@@ -362,6 +380,8 @@ def build(brand, size, copy, variant: str, tag: str | None = None) -> Document:
     _chrome(ctx)
     if variant == "activity":
         BUILDERS[variant](ctx, copy, tag)
+    elif variant == "intro":
+        BUILDERS[variant](ctx, copy, member_count)
     else:
         BUILDERS[variant](ctx, copy)
     _check(doc, brand, size)
@@ -402,10 +422,12 @@ def _check(doc: Document, brand, size):
                                  % (doc.id, size.id, a.content, b.content, overlap_x, overlap_y))
 
 
-def build_all(brand, sizes, copy) -> list:
+def build_all(brand, sizes, copy, member_count=None) -> list:
+    if member_count is None:
+        member_count = spec.MEMBER_COUNT_OVERRIDE
     docs = []
     for size in sizes:
-        docs.append(build(brand, size, copy, "intro"))
+        docs.append(build(brand, size, copy, "intro", member_count=member_count))
         docs.append(build(brand, size, copy, "recruit"))
         for tag in ("公开活动", "会员专享", "闭门会"):
             docs.append(build(brand, size, copy, "activity", tag=tag))

@@ -6,8 +6,10 @@
     "variables": {
       "member_count": {
         "token": "会员规模",
-        "sample": "N",
-        "rule": "正整数，例如 120；物料上保持 N 占位，替换后才发布。"
+        "placeholder": "{{member_count}}",
+        "default": "{{member_count}}",
+        "sample": "120",
+        "rule": "构建期注入：--member-count 120 渲染「约 120 家会员企业」；不传参数时保留 {{member_count}} 合并字段，供排版/DAM 侧替换。"
       },
       "event_name": {
         "token": "活动名称",
@@ -70,7 +72,7 @@
       }
     ],
     "scale": {
-      "line": "约 N 家会员企业",
+      "line": "约 {{member_count}} 家会员企业",
       "label": "会员规模",
       "token": "{{member_count}}"
     },

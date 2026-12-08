@@ -14,6 +14,40 @@ CONTENT = os.path.join(ROOT, "content")
 
 INK_LIMIT = 3.0  # 300 % total area coverage, the usual sheet-fed / UV limit
 
+# The one merge field in the artwork.  content/copy.json keeps the token inside
+# the copy (「约 {{member_count}} 家会员企业」); the build only substitutes it when
+# an explicit value is supplied, so a default build always shows the field itself.
+MEMBER_COUNT_TOKEN = "{{member_count}}"
+
+# Set by tools/build.py --member-count, read by model.build_all().  None keeps the
+# merge field visible, an int (or "N") is substituted at build time.
+MEMBER_COUNT_OVERRIDE = None
+
+
+def set_member_count(value) -> None:
+    global MEMBER_COUNT_OVERRIDE
+    MEMBER_COUNT_OVERRIDE = value
+
+
+def parse_member_count(raw):
+    """None -> keep the merge field; "N" -> literal N; digits -> that number."""
+    if raw is None:
+        return None
+    value = str(raw).strip()
+    if value.upper() == "N":
+        return "N"
+    if value.isdigit() and int(value) > 0:
+        return str(int(value))
+    raise SystemExit(
+        "invalid --member-count %r: pass a positive integer (e.g. 120) or N" % raw)
+
+
+def render_member_count(template: str, value=None) -> str:
+    """Substitute the merge field; without a value the token stays in place."""
+    if value is None:
+        return template
+    return template.replace(MEMBER_COUNT_TOKEN, str(value))
+
 
 def _load(name: str) -> dict:
     with open(os.path.join(CONTENT, name), "r", encoding="utf-8") as fh:

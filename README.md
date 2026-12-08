@@ -40,9 +40,11 @@
 ## 一键重建
 
 ```
-python tools/build.py            # 字体 → 主视觉 → PDF → SVG → 预览/效果图/标注 → 断言
-python tools/build.py --quick    # 跳过 200 dpi 位图与 PNG 预览（约 1 分钟）
-python tools/verify.py           # 只跑断言，写 out/preflight/report.txt
+python tools/build.py                      # 字体 → 主视觉 → PDF → SVG → 预览/效果图/标注 → 断言
+python tools/build.py --quick              # 跳过 200 dpi 位图与 PNG 预览
+python tools/build.py --member-count 120   # 把会员规模注入成「约 120 家会员企业」
+python tools/build.py --member-count N     # 注入字面 N（旧版排版习惯）
+python tools/verify.py                     # 只跑断言，写 out/preflight/report.txt
 python -m unittest discover -s tests -v
 ```
 
@@ -63,9 +65,12 @@ docs/        印前说明与文案替换手册
 
 ## 改文案 / 改数字
 
-1. 编辑 `content/copy.json`（活动名称、时间、议程、嘉宾、会员规模都在这一个文件里）；
+1. 编辑 `content/copy.json`（活动名称、时间、议程、嘉宾都在这个文件里）；
 2. `python tools/build.py`。首次出现的汉字会自动并入字体子集（按文案哈希缓存，不需要手动处理缺字）；
-3. 会员规模把「约 N 家会员企业」里的 `N` 换成真实数字即可，`meta.variables.member_count` 记录了替换规则。
+3. 会员规模不是写死的数字：文案里是合并字段「约 {{member_count}} 家会员企业」，
+   `python tools/build.py --member-count 120` 渲染成「约 120 家会员企业」，不传参数则保留合并字段本身
+   （模板交接时就该看到占位符）。每次构建都会额外产出 `out/preview/member-scale-demo__800x2000.png`，
+   用 120 演示注入效果，可用来核对替换是否生效。
 
 详细步骤见 `docs/replacing-copy.md`。
 

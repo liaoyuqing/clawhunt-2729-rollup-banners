@@ -79,7 +79,7 @@
     <text x="468" y="1281.8" font-family="Noto Sans SC" font-weight="regular" font-size="38" fill="#A4AEB7" text-anchor="start" data-role="body">线索到签约</text>
     <text x="468" y="1334.24" font-family="Noto Sans SC" font-weight="regular" font-size="38" fill="#A4AEB7" text-anchor="start" data-role="body">全程可视</text>
     <text x="102.5" y="1461.8" font-family="Noto Sans SC" font-weight="medium" font-size="38" fill="#1F2A44" text-anchor="start" data-role="label">会员规模</text>
-    <text x="102.5" y="1559.8" font-family="Noto Sans SC" font-weight="bold" font-size="76" fill="#1F2A44" text-anchor="start" data-token="{{member_count}}" data-role="variable">约 N 家会员企业</text>
+    <text x="102.5" y="1559.8" font-family="Noto Sans SC" font-weight="bold" font-size="40" fill="#1F2A44" text-anchor="start" data-token="{{member_count}}" data-role="variable">约 {{member_count}} 家会员企业</text>
     <text x="62.5" y="1663.8" font-family="Noto Sans SC" font-weight="regular" font-size="38" fill="#A4AEB7" text-anchor="start" data-role="body">小程序会员端 · 官网</text>
     <text x="62.5" y="1718.9" font-family="Noto Sans SC" font-weight="regular" font-size="38" fill="#A4AEB7" text-anchor="start" data-role="body">管理驾驶舱 · AI 助手</text>
     <text x="62.5" y="1774" font-family="Noto Sans SC" font-weight="regular" font-size="38" fill="#A4AEB7" text-anchor="start" data-role="body">扫码了解更多</text>
