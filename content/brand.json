@@ -1,0 +1,146 @@
+{
+  "$comment": "Brand tokens. HEX is the reference for the three client-specified brand colours; CMYK is the build actually written to the PDF. Derived tints carry a CMYK build only - their HEX is computed from the preview conversion so there is never a second, contradictory source of truth. tools/verify.py asserts the 300% ink limit and that every CMYK build round-trips back to its HEX within 40/255 per channel.",
+  "brand_name": "会员空间平台",
+  "ink_limit": 3,
+  "colors": {
+    "navy": {
+      "hex": "#1F2A44",
+      "cmyk": [
+        0.8,
+        0.65,
+        0.4,
+        0.5
+      ],
+      "role": "主色 primary"
+    },
+    "sand": {
+      "hex": "#E8DCC8",
+      "cmyk": [
+        0.08,
+        0.11,
+        0.21,
+        0.02
+      ],
+      "role": "辅色 secondary"
+    },
+    "orange": {
+      "hex": "#E4572E",
+      "cmyk": [
+        0.03,
+        0.7,
+        0.85,
+        0.03
+      ],
+      "role": "强调色 accent"
+    },
+    "ink": {
+      "hex": "#11161F",
+      "cmyk": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "role": "正文黑 body black"
+    },
+    "paper": {
+      "hex": "#FFFFFF",
+      "cmyk": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "role": "纸白 paper white"
+    },
+    "navy-deep": {
+      "cmyk": [
+        0.88,
+        0.72,
+        0.45,
+        0.68
+      ],
+      "role": "背景场 banner field"
+    },
+    "navy-soft": {
+      "cmyk": [
+        0.72,
+        0.58,
+        0.36,
+        0.34
+      ],
+      "role": "卡片底 card surface"
+    },
+    "navy-line": {
+      "cmyk": [
+        0.52,
+        0.4,
+        0.32,
+        0.25
+      ],
+      "role": "细线与次级图 hairline"
+    },
+    "sand-panel": {
+      "cmyk": [
+        0.04,
+        0.06,
+        0.12,
+        0
+      ],
+      "role": "浅色面板 light panel"
+    },
+    "sand-dim": {
+      "cmyk": [
+        0.3,
+        0.26,
+        0.22,
+        0.08
+      ],
+      "role": "场上次级文字 secondary text"
+    },
+    "orange-dim": {
+      "cmyk": [
+        0.12,
+        0.6,
+        0.72,
+        0.12
+      ],
+      "role": "次强调 muted accent"
+    }
+  },
+  "type": {
+    "family": "Noto Sans SC",
+    "license": "SIL Open Font License 1.1",
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "bold": 700
+    },
+    "scale_mm": {
+      "brand_mark": 42,
+      "kicker": 40,
+      "h1_intro": 104,
+      "h1_recruit": 96,
+      "h1_activity": 88,
+      "lead": 56,
+      "lead_small": 46,
+      "section": 48,
+      "item_title": 46,
+      "row_title": 44,
+      "body": 40,
+      "micro": 38,
+      "num": 60,
+      "stat": 76,
+      "flow_num": 40,
+      "tag": 40
+    },
+    "min_em_mm": 38,
+    "line_height": {
+      "h1": 1.28,
+      "lead": 1.42,
+      "body": 1.52,
+      "item": 1.42,
+      "micro": 1.45
+    }
+  }
+}

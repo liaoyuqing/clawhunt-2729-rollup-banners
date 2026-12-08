@@ -1,0 +1,24 @@
+{
+  "upstream": "NotoSansSC-VF.ttf",
+  "license": "SIL Open Font License 1.1",
+  "license_file": "OFL.txt",
+  "text_sha256": "237284e125467088",
+  "faces": [
+    {
+      "file": "NotoSansSC-Regular.ttf",
+      "weight": 400,
+      "family": "Noto Sans SC"
+    },
+    {
+      "file": "NotoSansSC-Medium.ttf",
+      "weight": 500,
+      "family": "Noto Sans SC"
+    },
+    {
+      "file": "NotoSansSC-Bold.ttf",
+      "weight": 700,
+      "family": "Noto Sans SC"
+    }
+  ],
+  "subset_glyph_budget": 460
+}

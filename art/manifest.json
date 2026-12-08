@@ -1,0 +1,62 @@
+{
+  "dpi": 200.0,
+  "quality": 80,
+  "files": {
+    "quality": 80,
+    "800x2000": {
+      "print_jpg": "art/hero-field-800x2000-print.jpg",
+      "screen_jpg": "art/hero-field-800x2000-screen.jpg",
+      "print_bytes": 2953541,
+      "screen_bytes": 662130,
+      "colour": "DeviceCMYK (4 channels, no ICC profile embedded)",
+      "detail": {
+        "dpi": 200.0,
+        "px": [
+          6346,
+          5644
+        ],
+        "size_mm": [
+          806.0,
+          716.8
+        ],
+        "top_mm": 1900.0,
+        "bottom_mm": 1183.2,
+        "ink_limit_ok": true,
+        "mean_ink": [
+          0.8319,
+          0.6819,
+          0.4314,
+          0.6222
+        ]
+      }
+    },
+    "850x2000": {
+      "print_jpg": "art/hero-field-850x2000-print.jpg",
+      "screen_jpg": "art/hero-field-850x2000-screen.jpg",
+      "print_bytes": 3137528,
+      "screen_bytes": 705093,
+      "colour": "DeviceCMYK (4 channels, no ICC profile embedded)",
+      "detail": {
+        "dpi": 200.0,
+        "px": [
+          6740,
+          5644
+        ],
+        "size_mm": [
+          856.0,
+          716.8
+        ],
+        "top_mm": 1900.0,
+        "bottom_mm": 1183.2,
+        "ink_limit_ok": true,
+        "mean_ink": [
+          0.8306,
+          0.6809,
+          0.4311,
+          0.6212
+        ]
+      }
+    }
+  },
+  "generator": "tools/genart.py"
+}

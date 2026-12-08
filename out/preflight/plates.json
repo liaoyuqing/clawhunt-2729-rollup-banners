@@ -1,0 +1,28 @@
+{
+  "preview": [
+    "out/preview/intro__800x2000.png",
+    "out/preview/recruit__800x2000.png",
+    "out/preview/activity-public__800x2000.png",
+    "out/preview/activity-member__800x2000.png",
+    "out/preview/activity-closed__800x2000.png",
+    "out/preview/intro__850x2000.png",
+    "out/preview/recruit__850x2000.png",
+    "out/preview/activity-public__850x2000.png",
+    "out/preview/activity-member__850x2000.png",
+    "out/preview/activity-closed__850x2000.png"
+  ],
+  "effects": [
+    "out/effects/effect-intro__800x2000.png",
+    "out/effects/effect-recruit__800x2000.png",
+    "out/effects/effect-activity-closed__800x2000.png",
+    "out/effects/effect-group__800x2000.png"
+  ],
+  "preflight": [
+    "out/preflight/plate-zones__intro__800x2000.png",
+    "out/preflight/plate-type__recruit__800x2000.png",
+    "out/preflight/plate-assets__activity-public__800x2000.png",
+    "out/preflight/plate-zones__intro__850x2000.png",
+    "out/preflight/plate-type__recruit__850x2000.png",
+    "out/preflight/plate-assets__activity-public__850x2000.png"
+  ]
+}

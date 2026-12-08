@@ -1,0 +1,1622 @@
+{
+  "generated_by": "tools/verify.py",
+  "checks": [
+    {
+      "id": "sizes.count",
+      "title": "two roll-up sizes are defined",
+      "ok": true,
+      "detail": "2 vs 2"
+    },
+    {
+      "id": "sizes.trim",
+      "title": "trim sizes 800x2000 and 850x2000 mm",
+      "ok": true,
+      "detail": [
+        [
+          800.0,
+          2000.0
+        ],
+        [
+          850.0,
+          2000.0
+        ]
+      ]
+    },
+    {
+      "id": "sizes.page.800x2000",
+      "title": "page = trim + 2x3 mm bleed (800x2000)",
+      "ok": true,
+      "detail": "(806.0, 2006.0) vs (806.0, 2006.0)"
+    },
+    {
+      "id": "sizes.bleed.800x2000",
+      "title": "bleed 3 mm (800x2000)",
+      "ok": true,
+      "detail": "3.0 vs 3.0"
+    },
+    {
+      "id": "sizes.page.850x2000",
+      "title": "page = trim + 2x3 mm bleed (850x2000)",
+      "ok": true,
+      "detail": "(856.0, 2006.0) vs (856.0, 2006.0)"
+    },
+    {
+      "id": "sizes.bleed.850x2000",
+      "title": "bleed 3 mm (850x2000)",
+      "ok": true,
+      "detail": "3.0 vs 3.0"
+    },
+    {
+      "id": "zones.stand",
+      "title": "bracket band 100 mm",
+      "ok": true,
+      "detail": "100 vs 100.0"
+    },
+    {
+      "id": "zones.bottom",
+      "title": "bottom band 200 mm",
+      "ok": true,
+      "detail": "200 vs 200.0"
+    },
+    {
+      "id": "brand.navy",
+      "title": "brand colour navy is #1F2A44",
+      "ok": true,
+      "detail": "'#1F2A44' vs '#1F2A44'"
+    },
+    {
+      "id": "brand.sand",
+      "title": "brand colour sand is #E8DCC8",
+      "ok": true,
+      "detail": "'#E8DCC8' vs '#E8DCC8'"
+    },
+    {
+      "id": "brand.orange",
+      "title": "brand colour orange is #E4572E",
+      "ok": true,
+      "detail": "'#E4572E' vs '#E4572E'"
+    },
+    {
+      "id": "brand.ink_limit",
+      "title": "every brand colour stays under 300 percent ink",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "id": "docs.count",
+      "title": "ten documents (five variants x two sizes)",
+      "ok": true,
+      "detail": "10 vs 10"
+    },
+    {
+      "id": "docs.intro",
+      "title": "intro rendered for both sizes",
+      "ok": true,
+      "detail": "2 vs 2"
+    },
+    {
+      "id": "docs.recruit",
+      "title": "recruit rendered for both sizes",
+      "ok": true,
+      "detail": "2 vs 2"
+    },
+    {
+      "id": "docs.activity-public",
+      "title": "activity-public rendered for both sizes",
+      "ok": true,
+      "detail": "2 vs 2"
+    },
+    {
+      "id": "docs.activity-member",
+      "title": "activity-member rendered for both sizes",
+      "ok": true,
+      "detail": "2 vs 2"
+    },
+    {
+      "id": "docs.activity-closed",
+      "title": "activity-closed rendered for both sizes",
+      "ok": true,
+      "detail": "2 vs 2"
+    },
+    {
+      "id": "hero.ratio.intro 800x2000",
+      "title": "hero band = upper 1/3 (intro 800x2000)",
+      "ok": true,
+      "detail": "0.3334 vs 0.3334"
+    },
+    {
+      "id": "hero.bottom.intro 800x2000",
+      "title": "hero band ends at 2/3 height (intro 800x2000)",
+      "ok": true,
+      "detail": "1333.2 vs 1333.33"
+    },
+    {
+      "id": "zones_top.intro 800x2000",
+      "title": "no text inside the top 100 mm bracket band (intro 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom.intro 800x2000",
+      "title": "no text inside the bottom 200 mm band (intro 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom_marks.intro 800x2000",
+      "title": "no QR / image inside the bottom band (intro 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "type_floor.intro 800x2000",
+      "title": "every text has an ink height >= 30 mm (intro 800x2000)",
+      "ok": true,
+      "detail": "min 32.38 mm"
+    },
+    {
+      "id": "type_scale.intro 800x2000",
+      "title": "every text is at least the 38 mm min em (intro 800x2000)",
+      "ok": true,
+      "detail": "min 38.0 mm em"
+    },
+    {
+      "id": "margins.intro 800x2000",
+      "title": "text stays inside the side margins (intro 800x2000)",
+      "ok": true,
+      "detail": "left 56.0 / right 680.0 vs margin 56.0"
+    },
+    {
+      "id": "overlap.intro 800x2000",
+      "title": "no overlapping text runs (intro 800x2000)",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "id": "qr.intro 800x2000",
+      "title": "QR placeholder present (intro 800x2000)",
+      "ok": true,
+      "detail": "1 code(s)"
+    },
+    {
+      "id": "image_dpi.intro 800x2000.hero-field-800x2000-print.jpg",
+      "title": "placed image >= 150 dpi (intro 800x2000, art)",
+      "ok": true,
+      "detail": "200.0 dpi at 806 x 717 mm"
+    },
+    {
+      "id": "image_dpi.intro 800x2000.hero-field-800x2000-screen.jpg",
+      "title": "placed image >= 150 dpi (intro 800x2000, art-preview)",
+      "ok": true,
+      "detail": "200.0 dpi at 806 x 717 mm"
+    },
+    {
+      "id": "ink_limit.intro 800x2000",
+      "title": "total ink <= 300 percent (intro 800x2000)",
+      "ok": true,
+      "detail": "max navy-deep at 273 percent"
+    },
+    {
+      "id": "hero.ratio.recruit 800x2000",
+      "title": "hero band = upper 1/3 (recruit 800x2000)",
+      "ok": true,
+      "detail": "0.3334 vs 0.3334"
+    },
+    {
+      "id": "hero.bottom.recruit 800x2000",
+      "title": "hero band ends at 2/3 height (recruit 800x2000)",
+      "ok": true,
+      "detail": "1333.2 vs 1333.33"
+    },
+    {
+      "id": "zones_top.recruit 800x2000",
+      "title": "no text inside the top 100 mm bracket band (recruit 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom.recruit 800x2000",
+      "title": "no text inside the bottom 200 mm band (recruit 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom_marks.recruit 800x2000",
+      "title": "no QR / image inside the bottom band (recruit 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "type_floor.recruit 800x2000",
+      "title": "every text has an ink height >= 30 mm (recruit 800x2000)",
+      "ok": true,
+      "detail": "min 32.38 mm"
+    },
+    {
+      "id": "type_scale.recruit 800x2000",
+      "title": "every text is at least the 38 mm min em (recruit 800x2000)",
+      "ok": true,
+      "detail": "min 38.0 mm em"
+    },
+    {
+      "id": "margins.recruit 800x2000",
+      "title": "text stays inside the side margins (recruit 800x2000)",
+      "ok": true,
+      "detail": "left 56.0 / right 744.0 vs margin 56.0"
+    },
+    {
+      "id": "overlap.recruit 800x2000",
+      "title": "no overlapping text runs (recruit 800x2000)",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "id": "qr.recruit 800x2000",
+      "title": "QR placeholder present (recruit 800x2000)",
+      "ok": true,
+      "detail": "1 code(s)"
+    },
+    {
+      "id": "image_dpi.recruit 800x2000.hero-field-800x2000-print.jpg",
+      "title": "placed image >= 150 dpi (recruit 800x2000, art)",
+      "ok": true,
+      "detail": "200.0 dpi at 806 x 717 mm"
+    },
+    {
+      "id": "image_dpi.recruit 800x2000.hero-field-800x2000-screen.jpg",
+      "title": "placed image >= 150 dpi (recruit 800x2000, art-preview)",
+      "ok": true,
+      "detail": "200.0 dpi at 806 x 717 mm"
+    },
+    {
+      "id": "ink_limit.recruit 800x2000",
+      "title": "total ink <= 300 percent (recruit 800x2000)",
+      "ok": true,
+      "detail": "max navy-deep at 273 percent"
+    },
+    {
+      "id": "hero.ratio.activity-public 800x2000",
+      "title": "hero band = upper 1/3 (activity-public 800x2000)",
+      "ok": true,
+      "detail": "0.3334 vs 0.3334"
+    },
+    {
+      "id": "hero.bottom.activity-public 800x2000",
+      "title": "hero band ends at 2/3 height (activity-public 800x2000)",
+      "ok": true,
+      "detail": "1333.2 vs 1333.33"
+    },
+    {
+      "id": "zones_top.activity-public 800x2000",
+      "title": "no text inside the top 100 mm bracket band (activity-public 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom.activity-public 800x2000",
+      "title": "no text inside the bottom 200 mm band (activity-public 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom_marks.activity-public 800x2000",
+      "title": "no QR / image inside the bottom band (activity-public 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "type_floor.activity-public 800x2000",
+      "title": "every text has an ink height >= 30 mm (activity-public 800x2000)",
+      "ok": true,
+      "detail": "min 32.38 mm"
+    },
+    {
+      "id": "type_scale.activity-public 800x2000",
+      "title": "every text is at least the 38 mm min em (activity-public 800x2000)",
+      "ok": true,
+      "detail": "min 38.0 mm em"
+    },
+    {
+      "id": "margins.activity-public 800x2000",
+      "title": "text stays inside the side margins (activity-public 800x2000)",
+      "ok": true,
+      "detail": "left 56.0 / right 714.0 vs margin 56.0"
+    },
+    {
+      "id": "overlap.activity-public 800x2000",
+      "title": "no overlapping text runs (activity-public 800x2000)",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "id": "qr.activity-public 800x2000",
+      "title": "QR placeholder present (activity-public 800x2000)",
+      "ok": true,
+      "detail": "1 code(s)"
+    },
+    {
+      "id": "image_dpi.activity-public 800x2000.hero-field-800x2000-print.jpg",
+      "title": "placed image >= 150 dpi (activity-public 800x2000, art)",
+      "ok": true,
+      "detail": "200.0 dpi at 806 x 717 mm"
+    },
+    {
+      "id": "image_dpi.activity-public 800x2000.hero-field-800x2000-screen.jpg",
+      "title": "placed image >= 150 dpi (activity-public 800x2000, art-preview)",
+      "ok": true,
+      "detail": "200.0 dpi at 806 x 717 mm"
+    },
+    {
+      "id": "ink_limit.activity-public 800x2000",
+      "title": "total ink <= 300 percent (activity-public 800x2000)",
+      "ok": true,
+      "detail": "max navy-deep at 273 percent"
+    },
+    {
+      "id": "hero.ratio.activity-member 800x2000",
+      "title": "hero band = upper 1/3 (activity-member 800x2000)",
+      "ok": true,
+      "detail": "0.3334 vs 0.3334"
+    },
+    {
+      "id": "hero.bottom.activity-member 800x2000",
+      "title": "hero band ends at 2/3 height (activity-member 800x2000)",
+      "ok": true,
+      "detail": "1333.2 vs 1333.33"
+    },
+    {
+      "id": "zones_top.activity-member 800x2000",
+      "title": "no text inside the top 100 mm bracket band (activity-member 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom.activity-member 800x2000",
+      "title": "no text inside the bottom 200 mm band (activity-member 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom_marks.activity-member 800x2000",
+      "title": "no QR / image inside the bottom band (activity-member 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "type_floor.activity-member 800x2000",
+      "title": "every text has an ink height >= 30 mm (activity-member 800x2000)",
+      "ok": true,
+      "detail": "min 32.38 mm"
+    },
+    {
+      "id": "type_scale.activity-member 800x2000",
+      "title": "every text is at least the 38 mm min em (activity-member 800x2000)",
+      "ok": true,
+      "detail": "min 38.0 mm em"
+    },
+    {
+      "id": "margins.activity-member 800x2000",
+      "title": "text stays inside the side margins (activity-member 800x2000)",
+      "ok": true,
+      "detail": "left 56.0 / right 714.0 vs margin 56.0"
+    },
+    {
+      "id": "overlap.activity-member 800x2000",
+      "title": "no overlapping text runs (activity-member 800x2000)",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "id": "qr.activity-member 800x2000",
+      "title": "QR placeholder present (activity-member 800x2000)",
+      "ok": true,
+      "detail": "1 code(s)"
+    },
+    {
+      "id": "image_dpi.activity-member 800x2000.hero-field-800x2000-print.jpg",
+      "title": "placed image >= 150 dpi (activity-member 800x2000, art)",
+      "ok": true,
+      "detail": "200.0 dpi at 806 x 717 mm"
+    },
+    {
+      "id": "image_dpi.activity-member 800x2000.hero-field-800x2000-screen.jpg",
+      "title": "placed image >= 150 dpi (activity-member 800x2000, art-preview)",
+      "ok": true,
+      "detail": "200.0 dpi at 806 x 717 mm"
+    },
+    {
+      "id": "ink_limit.activity-member 800x2000",
+      "title": "total ink <= 300 percent (activity-member 800x2000)",
+      "ok": true,
+      "detail": "max navy-deep at 273 percent"
+    },
+    {
+      "id": "hero.ratio.activity-closed 800x2000",
+      "title": "hero band = upper 1/3 (activity-closed 800x2000)",
+      "ok": true,
+      "detail": "0.3334 vs 0.3334"
+    },
+    {
+      "id": "hero.bottom.activity-closed 800x2000",
+      "title": "hero band ends at 2/3 height (activity-closed 800x2000)",
+      "ok": true,
+      "detail": "1333.2 vs 1333.33"
+    },
+    {
+      "id": "zones_top.activity-closed 800x2000",
+      "title": "no text inside the top 100 mm bracket band (activity-closed 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom.activity-closed 800x2000",
+      "title": "no text inside the bottom 200 mm band (activity-closed 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom_marks.activity-closed 800x2000",
+      "title": "no QR / image inside the bottom band (activity-closed 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "type_floor.activity-closed 800x2000",
+      "title": "every text has an ink height >= 30 mm (activity-closed 800x2000)",
+      "ok": true,
+      "detail": "min 32.38 mm"
+    },
+    {
+      "id": "type_scale.activity-closed 800x2000",
+      "title": "every text is at least the 38 mm min em (activity-closed 800x2000)",
+      "ok": true,
+      "detail": "min 38.0 mm em"
+    },
+    {
+      "id": "margins.activity-closed 800x2000",
+      "title": "text stays inside the side margins (activity-closed 800x2000)",
+      "ok": true,
+      "detail": "left 56.0 / right 714.0 vs margin 56.0"
+    },
+    {
+      "id": "overlap.activity-closed 800x2000",
+      "title": "no overlapping text runs (activity-closed 800x2000)",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "id": "qr.activity-closed 800x2000",
+      "title": "QR placeholder present (activity-closed 800x2000)",
+      "ok": true,
+      "detail": "1 code(s)"
+    },
+    {
+      "id": "image_dpi.activity-closed 800x2000.hero-field-800x2000-print.jpg",
+      "title": "placed image >= 150 dpi (activity-closed 800x2000, art)",
+      "ok": true,
+      "detail": "200.0 dpi at 806 x 717 mm"
+    },
+    {
+      "id": "image_dpi.activity-closed 800x2000.hero-field-800x2000-screen.jpg",
+      "title": "placed image >= 150 dpi (activity-closed 800x2000, art-preview)",
+      "ok": true,
+      "detail": "200.0 dpi at 806 x 717 mm"
+    },
+    {
+      "id": "ink_limit.activity-closed 800x2000",
+      "title": "total ink <= 300 percent (activity-closed 800x2000)",
+      "ok": true,
+      "detail": "max navy-deep at 273 percent"
+    },
+    {
+      "id": "hero.ratio.intro 850x2000",
+      "title": "hero band = upper 1/3 (intro 850x2000)",
+      "ok": true,
+      "detail": "0.3334 vs 0.3334"
+    },
+    {
+      "id": "hero.bottom.intro 850x2000",
+      "title": "hero band ends at 2/3 height (intro 850x2000)",
+      "ok": true,
+      "detail": "1333.2 vs 1333.33"
+    },
+    {
+      "id": "zones_top.intro 850x2000",
+      "title": "no text inside the top 100 mm bracket band (intro 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom.intro 850x2000",
+      "title": "no text inside the bottom 200 mm band (intro 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom_marks.intro 850x2000",
+      "title": "no QR / image inside the bottom band (intro 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "type_floor.intro 850x2000",
+      "title": "every text has an ink height >= 30 mm (intro 850x2000)",
+      "ok": true,
+      "detail": "min 32.38 mm"
+    },
+    {
+      "id": "type_scale.intro 850x2000",
+      "title": "every text is at least the 38 mm min em (intro 850x2000)",
+      "ok": true,
+      "detail": "min 38.0 mm em"
+    },
+    {
+      "id": "margins.intro 850x2000",
+      "title": "text stays inside the side margins (intro 850x2000)",
+      "ok": true,
+      "detail": "left 59.5 / right 695.0 vs margin 59.5"
+    },
+    {
+      "id": "overlap.intro 850x2000",
+      "title": "no overlapping text runs (intro 850x2000)",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "id": "qr.intro 850x2000",
+      "title": "QR placeholder present (intro 850x2000)",
+      "ok": true,
+      "detail": "1 code(s)"
+    },
+    {
+      "id": "image_dpi.intro 850x2000.hero-field-850x2000-print.jpg",
+      "title": "placed image >= 150 dpi (intro 850x2000, art)",
+      "ok": true,
+      "detail": "200.0 dpi at 856 x 717 mm"
+    },
+    {
+      "id": "image_dpi.intro 850x2000.hero-field-850x2000-screen.jpg",
+      "title": "placed image >= 150 dpi (intro 850x2000, art-preview)",
+      "ok": true,
+      "detail": "200.0 dpi at 856 x 717 mm"
+    },
+    {
+      "id": "ink_limit.intro 850x2000",
+      "title": "total ink <= 300 percent (intro 850x2000)",
+      "ok": true,
+      "detail": "max navy-deep at 273 percent"
+    },
+    {
+      "id": "hero.ratio.recruit 850x2000",
+      "title": "hero band = upper 1/3 (recruit 850x2000)",
+      "ok": true,
+      "detail": "0.3334 vs 0.3334"
+    },
+    {
+      "id": "hero.bottom.recruit 850x2000",
+      "title": "hero band ends at 2/3 height (recruit 850x2000)",
+      "ok": true,
+      "detail": "1333.2 vs 1333.33"
+    },
+    {
+      "id": "zones_top.recruit 850x2000",
+      "title": "no text inside the top 100 mm bracket band (recruit 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom.recruit 850x2000",
+      "title": "no text inside the bottom 200 mm band (recruit 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom_marks.recruit 850x2000",
+      "title": "no QR / image inside the bottom band (recruit 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "type_floor.recruit 850x2000",
+      "title": "every text has an ink height >= 30 mm (recruit 850x2000)",
+      "ok": true,
+      "detail": "min 32.38 mm"
+    },
+    {
+      "id": "type_scale.recruit 850x2000",
+      "title": "every text is at least the 38 mm min em (recruit 850x2000)",
+      "ok": true,
+      "detail": "min 38.0 mm em"
+    },
+    {
+      "id": "margins.recruit 850x2000",
+      "title": "text stays inside the side margins (recruit 850x2000)",
+      "ok": true,
+      "detail": "left 59.5 / right 790.5 vs margin 59.5"
+    },
+    {
+      "id": "overlap.recruit 850x2000",
+      "title": "no overlapping text runs (recruit 850x2000)",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "id": "qr.recruit 850x2000",
+      "title": "QR placeholder present (recruit 850x2000)",
+      "ok": true,
+      "detail": "1 code(s)"
+    },
+    {
+      "id": "image_dpi.recruit 850x2000.hero-field-850x2000-print.jpg",
+      "title": "placed image >= 150 dpi (recruit 850x2000, art)",
+      "ok": true,
+      "detail": "200.0 dpi at 856 x 717 mm"
+    },
+    {
+      "id": "image_dpi.recruit 850x2000.hero-field-850x2000-screen.jpg",
+      "title": "placed image >= 150 dpi (recruit 850x2000, art-preview)",
+      "ok": true,
+      "detail": "200.0 dpi at 856 x 717 mm"
+    },
+    {
+      "id": "ink_limit.recruit 850x2000",
+      "title": "total ink <= 300 percent (recruit 850x2000)",
+      "ok": true,
+      "detail": "max navy-deep at 273 percent"
+    },
+    {
+      "id": "hero.ratio.activity-public 850x2000",
+      "title": "hero band = upper 1/3 (activity-public 850x2000)",
+      "ok": true,
+      "detail": "0.3334 vs 0.3334"
+    },
+    {
+      "id": "hero.bottom.activity-public 850x2000",
+      "title": "hero band ends at 2/3 height (activity-public 850x2000)",
+      "ok": true,
+      "detail": "1333.2 vs 1333.33"
+    },
+    {
+      "id": "zones_top.activity-public 850x2000",
+      "title": "no text inside the top 100 mm bracket band (activity-public 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom.activity-public 850x2000",
+      "title": "no text inside the bottom 200 mm band (activity-public 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom_marks.activity-public 850x2000",
+      "title": "no QR / image inside the bottom band (activity-public 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "type_floor.activity-public 850x2000",
+      "title": "every text has an ink height >= 30 mm (activity-public 850x2000)",
+      "ok": true,
+      "detail": "min 32.38 mm"
+    },
+    {
+      "id": "type_scale.activity-public 850x2000",
+      "title": "every text is at least the 38 mm min em (activity-public 850x2000)",
+      "ok": true,
+      "detail": "min 38.0 mm em"
+    },
+    {
+      "id": "margins.activity-public 850x2000",
+      "title": "text stays inside the side margins (activity-public 850x2000)",
+      "ok": true,
+      "detail": "left 59.5 / right 717.5 vs margin 59.5"
+    },
+    {
+      "id": "overlap.activity-public 850x2000",
+      "title": "no overlapping text runs (activity-public 850x2000)",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "id": "qr.activity-public 850x2000",
+      "title": "QR placeholder present (activity-public 850x2000)",
+      "ok": true,
+      "detail": "1 code(s)"
+    },
+    {
+      "id": "image_dpi.activity-public 850x2000.hero-field-850x2000-print.jpg",
+      "title": "placed image >= 150 dpi (activity-public 850x2000, art)",
+      "ok": true,
+      "detail": "200.0 dpi at 856 x 717 mm"
+    },
+    {
+      "id": "image_dpi.activity-public 850x2000.hero-field-850x2000-screen.jpg",
+      "title": "placed image >= 150 dpi (activity-public 850x2000, art-preview)",
+      "ok": true,
+      "detail": "200.0 dpi at 856 x 717 mm"
+    },
+    {
+      "id": "ink_limit.activity-public 850x2000",
+      "title": "total ink <= 300 percent (activity-public 850x2000)",
+      "ok": true,
+      "detail": "max navy-deep at 273 percent"
+    },
+    {
+      "id": "hero.ratio.activity-member 850x2000",
+      "title": "hero band = upper 1/3 (activity-member 850x2000)",
+      "ok": true,
+      "detail": "0.3334 vs 0.3334"
+    },
+    {
+      "id": "hero.bottom.activity-member 850x2000",
+      "title": "hero band ends at 2/3 height (activity-member 850x2000)",
+      "ok": true,
+      "detail": "1333.2 vs 1333.33"
+    },
+    {
+      "id": "zones_top.activity-member 850x2000",
+      "title": "no text inside the top 100 mm bracket band (activity-member 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom.activity-member 850x2000",
+      "title": "no text inside the bottom 200 mm band (activity-member 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom_marks.activity-member 850x2000",
+      "title": "no QR / image inside the bottom band (activity-member 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "type_floor.activity-member 850x2000",
+      "title": "every text has an ink height >= 30 mm (activity-member 850x2000)",
+      "ok": true,
+      "detail": "min 32.38 mm"
+    },
+    {
+      "id": "type_scale.activity-member 850x2000",
+      "title": "every text is at least the 38 mm min em (activity-member 850x2000)",
+      "ok": true,
+      "detail": "min 38.0 mm em"
+    },
+    {
+      "id": "margins.activity-member 850x2000",
+      "title": "text stays inside the side margins (activity-member 850x2000)",
+      "ok": true,
+      "detail": "left 59.5 / right 717.5 vs margin 59.5"
+    },
+    {
+      "id": "overlap.activity-member 850x2000",
+      "title": "no overlapping text runs (activity-member 850x2000)",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "id": "qr.activity-member 850x2000",
+      "title": "QR placeholder present (activity-member 850x2000)",
+      "ok": true,
+      "detail": "1 code(s)"
+    },
+    {
+      "id": "image_dpi.activity-member 850x2000.hero-field-850x2000-print.jpg",
+      "title": "placed image >= 150 dpi (activity-member 850x2000, art)",
+      "ok": true,
+      "detail": "200.0 dpi at 856 x 717 mm"
+    },
+    {
+      "id": "image_dpi.activity-member 850x2000.hero-field-850x2000-screen.jpg",
+      "title": "placed image >= 150 dpi (activity-member 850x2000, art-preview)",
+      "ok": true,
+      "detail": "200.0 dpi at 856 x 717 mm"
+    },
+    {
+      "id": "ink_limit.activity-member 850x2000",
+      "title": "total ink <= 300 percent (activity-member 850x2000)",
+      "ok": true,
+      "detail": "max navy-deep at 273 percent"
+    },
+    {
+      "id": "hero.ratio.activity-closed 850x2000",
+      "title": "hero band = upper 1/3 (activity-closed 850x2000)",
+      "ok": true,
+      "detail": "0.3334 vs 0.3334"
+    },
+    {
+      "id": "hero.bottom.activity-closed 850x2000",
+      "title": "hero band ends at 2/3 height (activity-closed 850x2000)",
+      "ok": true,
+      "detail": "1333.2 vs 1333.33"
+    },
+    {
+      "id": "zones_top.activity-closed 850x2000",
+      "title": "no text inside the top 100 mm bracket band (activity-closed 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom.activity-closed 850x2000",
+      "title": "no text inside the bottom 200 mm band (activity-closed 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "zones_bottom_marks.activity-closed 850x2000",
+      "title": "no QR / image inside the bottom band (activity-closed 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "type_floor.activity-closed 850x2000",
+      "title": "every text has an ink height >= 30 mm (activity-closed 850x2000)",
+      "ok": true,
+      "detail": "min 32.38 mm"
+    },
+    {
+      "id": "type_scale.activity-closed 850x2000",
+      "title": "every text is at least the 38 mm min em (activity-closed 850x2000)",
+      "ok": true,
+      "detail": "min 38.0 mm em"
+    },
+    {
+      "id": "margins.activity-closed 850x2000",
+      "title": "text stays inside the side margins (activity-closed 850x2000)",
+      "ok": true,
+      "detail": "left 59.5 / right 717.5 vs margin 59.5"
+    },
+    {
+      "id": "overlap.activity-closed 850x2000",
+      "title": "no overlapping text runs (activity-closed 850x2000)",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "id": "qr.activity-closed 850x2000",
+      "title": "QR placeholder present (activity-closed 850x2000)",
+      "ok": true,
+      "detail": "1 code(s)"
+    },
+    {
+      "id": "image_dpi.activity-closed 850x2000.hero-field-850x2000-print.jpg",
+      "title": "placed image >= 150 dpi (activity-closed 850x2000, art)",
+      "ok": true,
+      "detail": "200.0 dpi at 856 x 717 mm"
+    },
+    {
+      "id": "image_dpi.activity-closed 850x2000.hero-field-850x2000-screen.jpg",
+      "title": "placed image >= 150 dpi (activity-closed 850x2000, art-preview)",
+      "ok": true,
+      "detail": "200.0 dpi at 856 x 717 mm"
+    },
+    {
+      "id": "ink_limit.activity-closed 850x2000",
+      "title": "total ink <= 300 percent (activity-closed 850x2000)",
+      "ok": true,
+      "detail": "max navy-deep at 273 percent"
+    },
+    {
+      "id": "copy.intro_scale",
+      "title": "member scale reads as a variable placeholder",
+      "ok": true,
+      "detail": [
+        "brand_placeholder",
+        "{{member_count}}"
+      ]
+    },
+    {
+      "id": "copy.intro_services",
+      "title": "four core services on the intro banner",
+      "ok": true,
+      "detail": [
+        "会员数据中台",
+        "资源对接",
+        "知识库",
+        "招商工作台"
+      ]
+    },
+    {
+      "id": "copy.intro_position",
+      "title": "one-sentence positioning line present",
+      "ok": true,
+      "detail": [
+        "从场地运营到产业连接，",
+        "把会员、知识与商机",
+        "连成一张网。"
+      ]
+    },
+    {
+      "id": "copy.recruit_benefits",
+      "title": "five member benefits",
+      "ok": true,
+      "detail": [
+        "优先使用会议与活动空间",
+        "专属资源对接与商机推介",
+        "知识库与 SOP 全年开放",
+        "管家一对一，24 小时内响应",
+        "品牌联合曝光与活动共创"
+      ]
+    },
+    {
+      "id": "copy.recruit_profiles",
+      "title": "three company profiles",
+      "ok": true,
+      "detail": [
+        "成长型企业",
+        "专业服务机构",
+        "园区与商会"
+      ]
+    },
+    {
+      "id": "copy.recruit_steps",
+      "title": "four join steps",
+      "ok": true,
+      "detail": [
+        "提交资料",
+        "资格确认",
+        "权益沟通",
+        "开通会员"
+      ]
+    },
+    {
+      "id": "copy.consult_scan",
+      "title": "consultation is scan-the-code, not a phone number",
+      "ok": true,
+      "detail": "扫码联系管家"
+    },
+    {
+      "id": "copy.no_phone.intro.800x2000",
+      "title": "no phone number anywhere (intro 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "copy.no_phone.recruit.800x2000",
+      "title": "no phone number anywhere (recruit 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "copy.no_phone.activity-public.800x2000",
+      "title": "no phone number anywhere (activity-public 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "copy.no_phone.activity-member.800x2000",
+      "title": "no phone number anywhere (activity-member 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "copy.no_phone.activity-closed.800x2000",
+      "title": "no phone number anywhere (activity-closed 800x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "copy.no_phone.intro.850x2000",
+      "title": "no phone number anywhere (intro 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "copy.no_phone.recruit.850x2000",
+      "title": "no phone number anywhere (recruit 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "copy.no_phone.activity-public.850x2000",
+      "title": "no phone number anywhere (activity-public 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "copy.no_phone.activity-member.850x2000",
+      "title": "no phone number anywhere (activity-member 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "copy.no_phone.activity-closed.850x2000",
+      "title": "no phone number anywhere (activity-closed 850x2000)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "copy.tags",
+      "title": "three activity tags rendered as chips",
+      "ok": true,
+      "detail": [
+        "公开活动",
+        "会员专享",
+        "闭门会"
+      ]
+    },
+    {
+      "id": "copy.closed_no_guest",
+      "title": "the closed-door banner shows no speakers",
+      "ok": true,
+      "detail": [
+        "嘉宾一",
+        "嘉宾二",
+        "嘉宾三"
+      ]
+    },
+    {
+      "id": "copy.public_guest",
+      "title": "the public banner lists the speakers",
+      "ok": true,
+      "detail": [
+        "嘉宾一",
+        "嘉宾二",
+        "嘉宾三"
+      ]
+    },
+    {
+      "id": "copy.closed_invite",
+      "title": "the closed-door banner carries the invitation note",
+      "ok": true,
+      "detail": "凭邀请入场，不对外公布名单。"
+    },
+    {
+      "id": "copy.variables",
+      "title": "replaceable fields declared in one place",
+      "ok": true,
+      "detail": "['agenda', 'event_name', 'event_time', 'member_count'] vs ['agenda', 'event_name', 'event_time', 'member_count']"
+    },
+    {
+      "id": "pdf.count",
+      "title": "ten print PDFs in out/pdf",
+      "ok": true,
+      "detail": "10 vs 10"
+    },
+    {
+      "id": "pdf.pages.activity-closed__800x2000.pdf",
+      "title": "single page (activity-closed__800x2000.pdf)",
+      "ok": true,
+      "detail": "1 vs 1"
+    },
+    {
+      "id": "pdf.media.activity-closed__800x2000.pdf",
+      "title": "media box includes 3 mm bleed (activity-closed__800x2000.pdf)",
+      "ok": true,
+      "detail": "(806.0, 2006.0) vs (806.0, 2006.0)"
+    },
+    {
+      "id": "pdf.trim.activity-closed__800x2000.pdf",
+      "title": "trim box = 800 x 2000 mm (activity-closed__800x2000.pdf)",
+      "ok": true,
+      "detail": "(800.0, 2000.0) vs (800.0, 2000.0)"
+    },
+    {
+      "id": "pdf.trim_offset.activity-closed__800x2000.pdf",
+      "title": "trim box offset by the bleed (activity-closed__800x2000.pdf)",
+      "ok": true,
+      "detail": "(3.0, 3.0) vs (3.0, 3.0)"
+    },
+    {
+      "id": "pdf.bleedbox.activity-closed__800x2000.pdf",
+      "title": "bleed box equals the media box (activity-closed__800x2000.pdf)",
+      "ok": true,
+      "detail": "(806.0, 2006.0) vs (806.0, 2006.0)"
+    },
+    {
+      "id": "pdf.cmyk.activity-closed__800x2000.pdf",
+      "title": "only CMYK colour operators (activity-closed__800x2000.pdf)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "id": "pdf.fonts.activity-closed__800x2000.pdf",
+      "title": "all fonts are embedded and subset (activity-closed__800x2000.pdf)",
+      "ok": true,
+      "detail": "3 font(s), 3 subset"
+    },
+    {
+      "id": "pdf.image_cs.activity-closed__800x2000.pdf.18",
+      "title": "image 18 is DeviceCMYK (activity-closed__800x2000.pdf)",
+      "ok": true,
+      "detail": "DeviceCMYK"
+    },
+    {
+      "id": "pdf.image_dpi.activity-closed__800x2000.pdf.18",
+      "title": "image 18 placed at >= 150 dpi (activity-closed__800x2000.pdf)",
+      "ok": true,
+      "detail": "200.0 dpi, 6346 px over 806.0 mm"
+    },
+    {
+      "id": "pdf.pages.activity-closed__850x2000.pdf",
+      "title": "single page (activity-closed__850x2000.pdf)",
+      "ok": true,
+      "detail": "1 vs 1"
+    },
+    {
+      "id": "pdf.media.activity-closed__850x2000.pdf",
+      "title": "media box includes 3 mm bleed (activity-closed__850x2000.pdf)",
+      "ok": true,
+      "detail": "(856.0, 2006.0) vs (856.0, 2006.0)"
+    },
+    {
+      "id": "pdf.trim.activity-closed__850x2000.pdf",
+      "title": "trim box = 850 x 2000 mm (activity-closed__850x2000.pdf)",
+      "ok": true,
+      "detail": "(850.0, 2000.0) vs (850.0, 2000.0)"
+    },
+    {
+      "id": "pdf.trim_offset.activity-closed__850x2000.pdf",
+      "title": "trim box offset by the bleed (activity-closed__850x2000.pdf)",
+      "ok": true,
+      "detail": "(3.0, 3.0) vs (3.0, 3.0)"
+    },
+    {
+      "id": "pdf.bleedbox.activity-closed__850x2000.pdf",
+      "title": "bleed box equals the media box (activity-closed__850x2000.pdf)",
+      "ok": true,
+      "detail": "(856.0, 2006.0) vs (856.0, 2006.0)"
+    },
+    {
+      "id": "pdf.cmyk.activity-closed__850x2000.pdf",
+      "title": "only CMYK colour operators (activity-closed__850x2000.pdf)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "id": "pdf.fonts.activity-closed__850x2000.pdf",
+      "title": "all fonts are embedded and subset (activity-closed__850x2000.pdf)",
+      "ok": true,
+      "detail": "3 font(s), 3 subset"
+    },
+    {
+      "id": "pdf.image_cs.activity-closed__850x2000.pdf.18",
+      "title": "image 18 is DeviceCMYK (activity-closed__850x2000.pdf)",
+      "ok": true,
+      "detail": "DeviceCMYK"
+    },
+    {
+      "id": "pdf.image_dpi.activity-closed__850x2000.pdf.18",
+      "title": "image 18 placed at >= 150 dpi (activity-closed__850x2000.pdf)",
+      "ok": true,
+      "detail": "200.0 dpi, 6740 px over 856.0 mm"
+    },
+    {
+      "id": "pdf.pages.activity-member__800x2000.pdf",
+      "title": "single page (activity-member__800x2000.pdf)",
+      "ok": true,
+      "detail": "1 vs 1"
+    },
+    {
+      "id": "pdf.media.activity-member__800x2000.pdf",
+      "title": "media box includes 3 mm bleed (activity-member__800x2000.pdf)",
+      "ok": true,
+      "detail": "(806.0, 2006.0) vs (806.0, 2006.0)"
+    },
+    {
+      "id": "pdf.trim.activity-member__800x2000.pdf",
+      "title": "trim box = 800 x 2000 mm (activity-member__800x2000.pdf)",
+      "ok": true,
+      "detail": "(800.0, 2000.0) vs (800.0, 2000.0)"
+    },
+    {
+      "id": "pdf.trim_offset.activity-member__800x2000.pdf",
+      "title": "trim box offset by the bleed (activity-member__800x2000.pdf)",
+      "ok": true,
+      "detail": "(3.0, 3.0) vs (3.0, 3.0)"
+    },
+    {
+      "id": "pdf.bleedbox.activity-member__800x2000.pdf",
+      "title": "bleed box equals the media box (activity-member__800x2000.pdf)",
+      "ok": true,
+      "detail": "(806.0, 2006.0) vs (806.0, 2006.0)"
+    },
+    {
+      "id": "pdf.cmyk.activity-member__800x2000.pdf",
+      "title": "only CMYK colour operators (activity-member__800x2000.pdf)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "id": "pdf.fonts.activity-member__800x2000.pdf",
+      "title": "all fonts are embedded and subset (activity-member__800x2000.pdf)",
+      "ok": true,
+      "detail": "3 font(s), 3 subset"
+    },
+    {
+      "id": "pdf.image_cs.activity-member__800x2000.pdf.18",
+      "title": "image 18 is DeviceCMYK (activity-member__800x2000.pdf)",
+      "ok": true,
+      "detail": "DeviceCMYK"
+    },
+    {
+      "id": "pdf.image_dpi.activity-member__800x2000.pdf.18",
+      "title": "image 18 placed at >= 150 dpi (activity-member__800x2000.pdf)",
+      "ok": true,
+      "detail": "200.0 dpi, 6346 px over 806.0 mm"
+    },
+    {
+      "id": "pdf.pages.activity-member__850x2000.pdf",
+      "title": "single page (activity-member__850x2000.pdf)",
+      "ok": true,
+      "detail": "1 vs 1"
+    },
+    {
+      "id": "pdf.media.activity-member__850x2000.pdf",
+      "title": "media box includes 3 mm bleed (activity-member__850x2000.pdf)",
+      "ok": true,
+      "detail": "(856.0, 2006.0) vs (856.0, 2006.0)"
+    },
+    {
+      "id": "pdf.trim.activity-member__850x2000.pdf",
+      "title": "trim box = 850 x 2000 mm (activity-member__850x2000.pdf)",
+      "ok": true,
+      "detail": "(850.0, 2000.0) vs (850.0, 2000.0)"
+    },
+    {
+      "id": "pdf.trim_offset.activity-member__850x2000.pdf",
+      "title": "trim box offset by the bleed (activity-member__850x2000.pdf)",
+      "ok": true,
+      "detail": "(3.0, 3.0) vs (3.0, 3.0)"
+    },
+    {
+      "id": "pdf.bleedbox.activity-member__850x2000.pdf",
+      "title": "bleed box equals the media box (activity-member__850x2000.pdf)",
+      "ok": true,
+      "detail": "(856.0, 2006.0) vs (856.0, 2006.0)"
+    },
+    {
+      "id": "pdf.cmyk.activity-member__850x2000.pdf",
+      "title": "only CMYK colour operators (activity-member__850x2000.pdf)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "id": "pdf.fonts.activity-member__850x2000.pdf",
+      "title": "all fonts are embedded and subset (activity-member__850x2000.pdf)",
+      "ok": true,
+      "detail": "3 font(s), 3 subset"
+    },
+    {
+      "id": "pdf.image_cs.activity-member__850x2000.pdf.18",
+      "title": "image 18 is DeviceCMYK (activity-member__850x2000.pdf)",
+      "ok": true,
+      "detail": "DeviceCMYK"
+    },
+    {
+      "id": "pdf.image_dpi.activity-member__850x2000.pdf.18",
+      "title": "image 18 placed at >= 150 dpi (activity-member__850x2000.pdf)",
+      "ok": true,
+      "detail": "200.0 dpi, 6740 px over 856.0 mm"
+    },
+    {
+      "id": "pdf.pages.activity-public__800x2000.pdf",
+      "title": "single page (activity-public__800x2000.pdf)",
+      "ok": true,
+      "detail": "1 vs 1"
+    },
+    {
+      "id": "pdf.media.activity-public__800x2000.pdf",
+      "title": "media box includes 3 mm bleed (activity-public__800x2000.pdf)",
+      "ok": true,
+      "detail": "(806.0, 2006.0) vs (806.0, 2006.0)"
+    },
+    {
+      "id": "pdf.trim.activity-public__800x2000.pdf",
+      "title": "trim box = 800 x 2000 mm (activity-public__800x2000.pdf)",
+      "ok": true,
+      "detail": "(800.0, 2000.0) vs (800.0, 2000.0)"
+    },
+    {
+      "id": "pdf.trim_offset.activity-public__800x2000.pdf",
+      "title": "trim box offset by the bleed (activity-public__800x2000.pdf)",
+      "ok": true,
+      "detail": "(3.0, 3.0) vs (3.0, 3.0)"
+    },
+    {
+      "id": "pdf.bleedbox.activity-public__800x2000.pdf",
+      "title": "bleed box equals the media box (activity-public__800x2000.pdf)",
+      "ok": true,
+      "detail": "(806.0, 2006.0) vs (806.0, 2006.0)"
+    },
+    {
+      "id": "pdf.cmyk.activity-public__800x2000.pdf",
+      "title": "only CMYK colour operators (activity-public__800x2000.pdf)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "id": "pdf.fonts.activity-public__800x2000.pdf",
+      "title": "all fonts are embedded and subset (activity-public__800x2000.pdf)",
+      "ok": true,
+      "detail": "3 font(s), 3 subset"
+    },
+    {
+      "id": "pdf.image_cs.activity-public__800x2000.pdf.18",
+      "title": "image 18 is DeviceCMYK (activity-public__800x2000.pdf)",
+      "ok": true,
+      "detail": "DeviceCMYK"
+    },
+    {
+      "id": "pdf.image_dpi.activity-public__800x2000.pdf.18",
+      "title": "image 18 placed at >= 150 dpi (activity-public__800x2000.pdf)",
+      "ok": true,
+      "detail": "200.0 dpi, 6346 px over 806.0 mm"
+    },
+    {
+      "id": "pdf.pages.activity-public__850x2000.pdf",
+      "title": "single page (activity-public__850x2000.pdf)",
+      "ok": true,
+      "detail": "1 vs 1"
+    },
+    {
+      "id": "pdf.media.activity-public__850x2000.pdf",
+      "title": "media box includes 3 mm bleed (activity-public__850x2000.pdf)",
+      "ok": true,
+      "detail": "(856.0, 2006.0) vs (856.0, 2006.0)"
+    },
+    {
+      "id": "pdf.trim.activity-public__850x2000.pdf",
+      "title": "trim box = 850 x 2000 mm (activity-public__850x2000.pdf)",
+      "ok": true,
+      "detail": "(850.0, 2000.0) vs (850.0, 2000.0)"
+    },
+    {
+      "id": "pdf.trim_offset.activity-public__850x2000.pdf",
+      "title": "trim box offset by the bleed (activity-public__850x2000.pdf)",
+      "ok": true,
+      "detail": "(3.0, 3.0) vs (3.0, 3.0)"
+    },
+    {
+      "id": "pdf.bleedbox.activity-public__850x2000.pdf",
+      "title": "bleed box equals the media box (activity-public__850x2000.pdf)",
+      "ok": true,
+      "detail": "(856.0, 2006.0) vs (856.0, 2006.0)"
+    },
+    {
+      "id": "pdf.cmyk.activity-public__850x2000.pdf",
+      "title": "only CMYK colour operators (activity-public__850x2000.pdf)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "id": "pdf.fonts.activity-public__850x2000.pdf",
+      "title": "all fonts are embedded and subset (activity-public__850x2000.pdf)",
+      "ok": true,
+      "detail": "3 font(s), 3 subset"
+    },
+    {
+      "id": "pdf.image_cs.activity-public__850x2000.pdf.18",
+      "title": "image 18 is DeviceCMYK (activity-public__850x2000.pdf)",
+      "ok": true,
+      "detail": "DeviceCMYK"
+    },
+    {
+      "id": "pdf.image_dpi.activity-public__850x2000.pdf.18",
+      "title": "image 18 placed at >= 150 dpi (activity-public__850x2000.pdf)",
+      "ok": true,
+      "detail": "200.0 dpi, 6740 px over 856.0 mm"
+    },
+    {
+      "id": "pdf.pages.intro__800x2000.pdf",
+      "title": "single page (intro__800x2000.pdf)",
+      "ok": true,
+      "detail": "1 vs 1"
+    },
+    {
+      "id": "pdf.media.intro__800x2000.pdf",
+      "title": "media box includes 3 mm bleed (intro__800x2000.pdf)",
+      "ok": true,
+      "detail": "(806.0, 2006.0) vs (806.0, 2006.0)"
+    },
+    {
+      "id": "pdf.trim.intro__800x2000.pdf",
+      "title": "trim box = 800 x 2000 mm (intro__800x2000.pdf)",
+      "ok": true,
+      "detail": "(800.0, 2000.0) vs (800.0, 2000.0)"
+    },
+    {
+      "id": "pdf.trim_offset.intro__800x2000.pdf",
+      "title": "trim box offset by the bleed (intro__800x2000.pdf)",
+      "ok": true,
+      "detail": "(3.0, 3.0) vs (3.0, 3.0)"
+    },
+    {
+      "id": "pdf.bleedbox.intro__800x2000.pdf",
+      "title": "bleed box equals the media box (intro__800x2000.pdf)",
+      "ok": true,
+      "detail": "(806.0, 2006.0) vs (806.0, 2006.0)"
+    },
+    {
+      "id": "pdf.cmyk.intro__800x2000.pdf",
+      "title": "only CMYK colour operators (intro__800x2000.pdf)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "id": "pdf.fonts.intro__800x2000.pdf",
+      "title": "all fonts are embedded and subset (intro__800x2000.pdf)",
+      "ok": true,
+      "detail": "3 font(s), 3 subset"
+    },
+    {
+      "id": "pdf.image_cs.intro__800x2000.pdf.18",
+      "title": "image 18 is DeviceCMYK (intro__800x2000.pdf)",
+      "ok": true,
+      "detail": "DeviceCMYK"
+    },
+    {
+      "id": "pdf.image_dpi.intro__800x2000.pdf.18",
+      "title": "image 18 placed at >= 150 dpi (intro__800x2000.pdf)",
+      "ok": true,
+      "detail": "200.0 dpi, 6346 px over 806.0 mm"
+    },
+    {
+      "id": "pdf.pages.intro__850x2000.pdf",
+      "title": "single page (intro__850x2000.pdf)",
+      "ok": true,
+      "detail": "1 vs 1"
+    },
+    {
+      "id": "pdf.media.intro__850x2000.pdf",
+      "title": "media box includes 3 mm bleed (intro__850x2000.pdf)",
+      "ok": true,
+      "detail": "(856.0, 2006.0) vs (856.0, 2006.0)"
+    },
+    {
+      "id": "pdf.trim.intro__850x2000.pdf",
+      "title": "trim box = 850 x 2000 mm (intro__850x2000.pdf)",
+      "ok": true,
+      "detail": "(850.0, 2000.0) vs (850.0, 2000.0)"
+    },
+    {
+      "id": "pdf.trim_offset.intro__850x2000.pdf",
+      "title": "trim box offset by the bleed (intro__850x2000.pdf)",
+      "ok": true,
+      "detail": "(3.0, 3.0) vs (3.0, 3.0)"
+    },
+    {
+      "id": "pdf.bleedbox.intro__850x2000.pdf",
+      "title": "bleed box equals the media box (intro__850x2000.pdf)",
+      "ok": true,
+      "detail": "(856.0, 2006.0) vs (856.0, 2006.0)"
+    },
+    {
+      "id": "pdf.cmyk.intro__850x2000.pdf",
+      "title": "only CMYK colour operators (intro__850x2000.pdf)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "id": "pdf.fonts.intro__850x2000.pdf",
+      "title": "all fonts are embedded and subset (intro__850x2000.pdf)",
+      "ok": true,
+      "detail": "3 font(s), 3 subset"
+    },
+    {
+      "id": "pdf.image_cs.intro__850x2000.pdf.18",
+      "title": "image 18 is DeviceCMYK (intro__850x2000.pdf)",
+      "ok": true,
+      "detail": "DeviceCMYK"
+    },
+    {
+      "id": "pdf.image_dpi.intro__850x2000.pdf.18",
+      "title": "image 18 placed at >= 150 dpi (intro__850x2000.pdf)",
+      "ok": true,
+      "detail": "200.0 dpi, 6740 px over 856.0 mm"
+    },
+    {
+      "id": "pdf.pages.recruit__800x2000.pdf",
+      "title": "single page (recruit__800x2000.pdf)",
+      "ok": true,
+      "detail": "1 vs 1"
+    },
+    {
+      "id": "pdf.media.recruit__800x2000.pdf",
+      "title": "media box includes 3 mm bleed (recruit__800x2000.pdf)",
+      "ok": true,
+      "detail": "(806.0, 2006.0) vs (806.0, 2006.0)"
+    },
+    {
+      "id": "pdf.trim.recruit__800x2000.pdf",
+      "title": "trim box = 800 x 2000 mm (recruit__800x2000.pdf)",
+      "ok": true,
+      "detail": "(800.0, 2000.0) vs (800.0, 2000.0)"
+    },
+    {
+      "id": "pdf.trim_offset.recruit__800x2000.pdf",
+      "title": "trim box offset by the bleed (recruit__800x2000.pdf)",
+      "ok": true,
+      "detail": "(3.0, 3.0) vs (3.0, 3.0)"
+    },
+    {
+      "id": "pdf.bleedbox.recruit__800x2000.pdf",
+      "title": "bleed box equals the media box (recruit__800x2000.pdf)",
+      "ok": true,
+      "detail": "(806.0, 2006.0) vs (806.0, 2006.0)"
+    },
+    {
+      "id": "pdf.cmyk.recruit__800x2000.pdf",
+      "title": "only CMYK colour operators (recruit__800x2000.pdf)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "id": "pdf.fonts.recruit__800x2000.pdf",
+      "title": "all fonts are embedded and subset (recruit__800x2000.pdf)",
+      "ok": true,
+      "detail": "3 font(s), 3 subset"
+    },
+    {
+      "id": "pdf.image_cs.recruit__800x2000.pdf.18",
+      "title": "image 18 is DeviceCMYK (recruit__800x2000.pdf)",
+      "ok": true,
+      "detail": "DeviceCMYK"
+    },
+    {
+      "id": "pdf.image_dpi.recruit__800x2000.pdf.18",
+      "title": "image 18 placed at >= 150 dpi (recruit__800x2000.pdf)",
+      "ok": true,
+      "detail": "200.0 dpi, 6346 px over 806.0 mm"
+    },
+    {
+      "id": "pdf.pages.recruit__850x2000.pdf",
+      "title": "single page (recruit__850x2000.pdf)",
+      "ok": true,
+      "detail": "1 vs 1"
+    },
+    {
+      "id": "pdf.media.recruit__850x2000.pdf",
+      "title": "media box includes 3 mm bleed (recruit__850x2000.pdf)",
+      "ok": true,
+      "detail": "(856.0, 2006.0) vs (856.0, 2006.0)"
+    },
+    {
+      "id": "pdf.trim.recruit__850x2000.pdf",
+      "title": "trim box = 850 x 2000 mm (recruit__850x2000.pdf)",
+      "ok": true,
+      "detail": "(850.0, 2000.0) vs (850.0, 2000.0)"
+    },
+    {
+      "id": "pdf.trim_offset.recruit__850x2000.pdf",
+      "title": "trim box offset by the bleed (recruit__850x2000.pdf)",
+      "ok": true,
+      "detail": "(3.0, 3.0) vs (3.0, 3.0)"
+    },
+    {
+      "id": "pdf.bleedbox.recruit__850x2000.pdf",
+      "title": "bleed box equals the media box (recruit__850x2000.pdf)",
+      "ok": true,
+      "detail": "(856.0, 2006.0) vs (856.0, 2006.0)"
+    },
+    {
+      "id": "pdf.cmyk.recruit__850x2000.pdf",
+      "title": "only CMYK colour operators (recruit__850x2000.pdf)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "id": "pdf.fonts.recruit__850x2000.pdf",
+      "title": "all fonts are embedded and subset (recruit__850x2000.pdf)",
+      "ok": true,
+      "detail": "3 font(s), 3 subset"
+    },
+    {
+      "id": "pdf.image_cs.recruit__850x2000.pdf.18",
+      "title": "image 18 is DeviceCMYK (recruit__850x2000.pdf)",
+      "ok": true,
+      "detail": "DeviceCMYK"
+    },
+    {
+      "id": "pdf.image_dpi.recruit__850x2000.pdf.18",
+      "title": "image 18 placed at >= 150 dpi (recruit__850x2000.pdf)",
+      "ok": true,
+      "detail": "200.0 dpi, 6740 px over 856.0 mm"
+    }
+  ],
+  "pass": 261,
+  "fail": 0,
+  "ok": true
+}

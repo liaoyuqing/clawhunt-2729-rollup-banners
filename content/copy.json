@@ -1,0 +1,212 @@
+{
+  "$comment": "All copy is fictional demo copy for a generic 'membership space platform'. Screen/print text lives here; tools/model.py is the only consumer, so editing this file and re-running tools/build.py re-renders every deliverable. Strings shown with 'N' are variables by design.",
+  "meta": {
+    "brand_placeholder": "会员空间平台",
+    "note": "客户名称不出现在物料中；品牌位使用占位名「会员空间平台」。",
+    "variables": {
+      "member_count": {
+        "token": "会员规模",
+        "sample": "N",
+        "rule": "正整数，例如 120；物料上保持 N 占位，替换后才发布。"
+      },
+      "event_name": {
+        "token": "活动名称",
+        "sample": "产业资源对接日"
+      },
+      "event_time": {
+        "token": "活动时间",
+        "sample": "12 月 18 日（周五）14:00—17:30"
+      },
+      "agenda": {
+        "token": "议程",
+        "sample": "4 条，时间 + 议题"
+      }
+    }
+  },
+  "intro": {
+    "id": "intro",
+    "kicker": "01 平台介绍",
+    "h1_lines": [
+      "会员空间平台"
+    ],
+    "lead_lines": [
+      "从场地运营到产业连接，",
+      "把会员、知识与商机",
+      "连成一张网。"
+    ],
+    "services_title": "四类核心服务",
+    "services": [
+      {
+        "icon": "hub",
+        "name": "会员数据中台",
+        "desc_lines": [
+          "会员档案",
+          "与 CRM 打通"
+        ]
+      },
+      {
+        "icon": "link",
+        "name": "资源对接",
+        "desc_lines": [
+          "商机发布",
+          "与精准撮合"
+        ]
+      },
+      {
+        "icon": "book",
+        "name": "知识库",
+        "desc_lines": [
+          "SOP 与经验",
+          "沉淀为标准动作"
+        ]
+      },
+      {
+        "icon": "chart",
+        "name": "招商工作台",
+        "desc_lines": [
+          "线索到签约",
+          "全程可视"
+        ]
+      }
+    ],
+    "scale": {
+      "line": "约 N 家会员企业",
+      "label": "会员规模",
+      "token": "{{member_count}}"
+    },
+    "channel_lines": [
+      "小程序会员端 · 官网",
+      "管理驾驶舱 · AI 助手",
+      "扫码了解更多"
+    ],
+    "qr": {
+      "label_lines": [
+        "扫码",
+        "了解更多"
+      ],
+      "caption": "二维码占位"
+    },
+    "art": "rings"
+  },
+  "recruit": {
+    "id": "recruit",
+    "kicker": "02 会员招募",
+    "h1_lines": [
+      "加入会员空间"
+    ],
+    "lead_lines": [
+      "把资源、知识与商机，",
+      "变成日常可用的工具。"
+    ],
+    "benefits_title": "会员权益",
+    "benefits": [
+      "优先使用会议与活动空间",
+      "专属资源对接与商机推介",
+      "知识库与 SOP 全年开放",
+      "管家一对一，24 小时内响应",
+      "品牌联合曝光与活动共创"
+    ],
+    "profiles_title": "适合加入的企业",
+    "profiles": [
+      {
+        "no": "01",
+        "title": "成长型企业",
+        "desc": "10—200 人"
+      },
+      {
+        "no": "02",
+        "title": "专业服务机构",
+        "desc": "财税 · 法务 · 咨询"
+      },
+      {
+        "no": "03",
+        "title": "园区与商会",
+        "desc": "区域产业网络"
+      }
+    ],
+    "flow_title": "入会四步",
+    "flow": [
+      "提交资料",
+      "资格确认",
+      "权益沟通",
+      "开通会员"
+    ],
+    "consult": {
+      "line": "扫码联系管家",
+      "qr_label_lines": [
+        "咨询",
+        "联系管家"
+      ]
+    },
+    "qr": {
+      "caption": "二维码占位"
+    },
+    "art": "ribbon"
+  },
+  "activity": {
+    "id": "activity",
+    "kicker": "03 活动通用",
+    "tags": [
+      "公开活动",
+      "会员专享",
+      "闭门会"
+    ],
+    "event_name_lines": [
+      "产业资源对接日"
+    ],
+    "event_series": "第 12 期",
+    "event_time_lines": [
+      "12 月 18 日（周五）",
+      "14:00—17:30"
+    ],
+    "venue": "会员空间 · 三层路演厅",
+    "agenda_title": "议程",
+    "agenda": [
+      [
+        "14:00",
+        "签到与自由交流"
+      ],
+      [
+        "14:30",
+        "主题分享：会员业务的这一年"
+      ],
+      [
+        "15:40",
+        "资源对接圆桌"
+      ],
+      [
+        "17:00",
+        "自由洽谈与收尾"
+      ]
+    ],
+    "guests_title": "分享嘉宾",
+    "guests": [
+      {
+        "name": "嘉宾一",
+        "role": "机构 · 职务"
+      },
+      {
+        "name": "嘉宾二",
+        "role": "机构 · 职务"
+      },
+      {
+        "name": "嘉宾三",
+        "role": "机构 · 职务"
+      }
+    ],
+    "closed_note_lines": [
+      "闭门会",
+      "仅限受邀会员"
+    ],
+    "closed_title": "参会方式",
+    "closed_notice": "凭邀请入场，不对外公布名单。",
+    "qr": {
+      "label_lines": [
+        "扫码",
+        "报名"
+      ],
+      "caption": "二维码占位"
+    },
+    "art": "columns"
+  }
+}

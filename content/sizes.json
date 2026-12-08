@@ -1,0 +1,27 @@
+{
+  "$comment": "Print geometry. Trim size in mm; 3 mm bleed on every side; 100 mm stand/bracket band at the top and 200 mm keep-clear band at the bottom carry no content.",
+  "bleed_mm": 3,
+  "stand_zone_mm": 100,
+  "bottom_zone_mm": 200,
+  "hero_ratio": 0.3334,
+  "margin_ratio": 0.07,
+  "sizes": [
+    {
+      "id": "800x2000",
+      "width_mm": 800,
+      "height_mm": 2000,
+      "role": "主规格 primary"
+    },
+    {
+      "id": "850x2000",
+      "width_mm": 850,
+      "height_mm": 2000,
+      "role": "适配版 wide adaptation"
+    }
+  ],
+  "raster": {
+    "hero_dpi": 200,
+    "hero_jpeg_quality": 80,
+    "screen_width_px": 1100
+  }
+}
